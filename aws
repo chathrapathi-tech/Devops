@@ -1,0 +1,3 @@
+• If an editor opens: save the merge message and exit. In Vim, press Esc, type :wq and press Enter.
+• If it says CONFLICT: open the named file, keep the lines you want, delete the <<<<<<<, ======= and >>>>>>> markers, then run git add . and git commit.
+• If you wanted master2
