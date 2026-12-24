@@ -1,0 +1,3 @@
+When merging pull requests, you can allow any combination of merge commits
+squashing, or rebasing. At least one option must be enabled. 
+If you have linear history requirement enabled on any protected branch, you must end.
